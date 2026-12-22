@@ -1,31 +1,59 @@
-# Hi 👋, I'm VISHAL DIXIT
+<div align="center">
 
-## Full Stack Developer
+# Hi 👋, I'm Vishal Dixit
 
-Connect with me: [vishaldixit1602@gmail.com](mailto:vishaldixit1602@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Full+Stack+%26+DevOps+Engineer;React+%7C+Next.js+%7C+Node.js+%7C+Python;AWS+%7C+Azure+%7C+Kubernetes+%7C+Terraform" alt="Full Stack and DevOps Engineer" />
 
-## Languages and Tools:
+**Building web apps and running them in production** at SharkOps Technologies · 📍 Kanpur Nagar, Uttar-Pradesh, India
 
-<p align="left">
-  <img src="https://img.shields.io/badge/C-%2300599C.svg?&style=flat-square&logo=c&logoColor=white" alt="C" height="30">
-  <img src="https://img.shields.io/badge/C%2B%2B-%2300599C.svg?&style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" height="30">
-  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?&style=flat-square&logo=css3&logoColor=white" alt="CSS3" height="30">
-  <img src="https://img.shields.io/badge/Django-%23092E20.svg?&style=flat-square&logo=django&logoColor=white" alt="Django" height="30">
-  <img src="https://img.shields.io/badge/Docker-%230db7ed.svg?&style=flat-square&logo=docker&logoColor=white" alt="Docker" height="30">
-  <img src="https://img.shields.io/badge/Express-%23404d59.svg?&style=flat-square&logo=express&logoColor=white" alt="Express" height="30">
+<a href="https://linkedin.com/in/vishal-dixit-112736250"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:vishaldixit1602@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-  <img src="https://img.shields.io/badge/Git-%23F05032.svg?&style=flat-square&logo=git&logoColor=white" alt="Git" height="30">
-  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?&style=flat-square&logo=html5&logoColor=white" alt="HTML5" height="30">
-  <img src="https://img.shields.io/badge/Java-%23F7DF1C.svg?&style=flat-square&logo=java&logoColor=white" alt="Java" height="30">
-  <img src="https://img.shields.io/badge/JavaScript-%23F7DF1C.svg?&style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" height="30">
-  <img src="https://img.shields.io/badge/Kubernetes-%2336c3f6.svg?&style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" height="30">
-  <img src="https://img.shields.io/badge/Linux-%232D72D9.svg?&style=flat-square&logo=linux&logoColor=white" alt="Linux" height="30">
-  <img src="https://img.shields.io/badge/MongoDB-%2347A248.svg?&style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" height="30">
-  <img src="https://img.shields.io/badge/MSSQL-%23CC2927.svg?&style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="MSSQL" height="30">
-  <img src="https://img.shields.io/badge/MySQL-%2300f.svg?&style=flat-square&logo=mysql&logoColor=white" alt="MySQL" height="30">
-  <img src="https://img.shields.io/badge/Node.js-%23339933.svg?&style=flat-square&logo=node.js&logoColor=white" alt="Node.js" height="30">
-  <img src="https://img.shields.io/badge/PHP-%23777BB4.svg?&style=flat-square&logo=php&logoColor=white" alt="PHP" height="30">
-  <img src="https://img.shields.io/badge/Python-%23239EED.svg?&style=flat-square&logo=python&logoColor=white" alt="Python" height="30">
-  <img src="https://img.shields.io/badge/React-%23282C34.svg?&style=flat-square&logo=react&logoColor=61DAFB" alt="React" height="30">
-  <img src="https://img.shields.io/badge/SQLite-%2307405e.svg?&style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" height="30">
-</p>
+</div>
+
+---
+
+## 🚀 What I do
+
+- ☸️ **Kubernetes:** migrated production services from EC2 using Helm and a phased rollout
+- 🏗️ **Infrastructure as code:** led a cross-region AWS migration and introduced Terraform
+- ☁️ **Multi-cloud:** developed a Python platform for provisioning VMs on Azure, GCP and OCI
+- 🔧 **Production:** own daily deployments, SSL, domains and debugging for client microservices
+
+## 🛠️ Tech stack
+
+<div align="center">
+
+**Development**
+
+<img src="https://skillicons.dev/icons?i=js,ts,py,cpp,react,nextjs,nodejs,express,flask&theme=dark" alt="JavaScript, TypeScript, Python, C++, React, Next.js, Node.js, Express, Flask" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase&theme=dark" alt="PostgreSQL, MySQL, MongoDB, Supabase" />
+
+**Cloud and DevOps**
+
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,terraform,jenkins,githubactions,nginx,linux,git&theme=dark" alt="AWS, Azure, GCP, Docker, Kubernetes, Terraform, Jenkins, GitHub Actions, Nginx, Linux, Git" />
+
+Also: Helm · OCI · SQL Server
+
+</div>
+
+## 📌 Featured projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| **CloudSync** | File storage with real-time sync, role-based access and previews | Next.js, Supabase |
+| **[Bitbox](https://github.com/Bitbox-Connect/Bitbox)** | Real-time collaborative developer platform | React, WebSockets, GitHub Actions |
+
+<details>
+<summary><b>🏆 More about me</b></summary>
+
+<br>
+
+- Previously a Full Stack Developer Intern at Kompatible Minds, where I built and deployed an applicant tracking system
+- Solved 1000+ problems across LeetCode, HackerRank, CodeChef and GeeksforGeeks
+- Open source contributor, GirlScript Summer of Code Extended 2024
+
+</details>
